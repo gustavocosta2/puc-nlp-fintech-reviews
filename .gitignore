@@ -1,0 +1,45 @@
+# Ambientes Virtuais
+.venv/
+.venv_torch/
+env/
+venv/
+
+# Caches e Bytecode Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# macOS e Editores
+.DS_Store
+*/.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Variáveis de ambiente e credenciais
+.env
+.env.*
+
+# Checkpoints pesados de Deep Learning
+results_bertimbau/
+*.pt
+*.bin
+*.safetensors
+
+# Builds temporários
+.chart-data-*
+.codex-build
+
+# Arquivos locais não publicados no GitHub
+GUIA_DEFESA_PESSOAL.md
+GUIA_ESTUDO_APRESENTACAO.md
+TAXONOMIA.md
+artigo/*
+!artigo/main.pdf
+apresentacao/
+reports/
+src/

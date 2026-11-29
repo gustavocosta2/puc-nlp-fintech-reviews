@@ -40,6 +40,8 @@ GUIA_ESTUDO_APRESENTACAO.md
 TAXONOMIA.md
 artigo/*
 !artigo/main.pdf
-apresentacao/
+apresentacao/*
+!apresentacao/apresentacao_final.pptx
+!apresentacao/apresentacao_final_slides.pdf
 reports/
 src/

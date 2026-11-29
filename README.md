@@ -4,6 +4,15 @@ Projeto desenvolvido para a disciplina de **Processamento de Linguagem Natural (
 
 Este repositório reúne os dados brutos, a base anotada e o notebook completo que executa todo o pipeline experimental: análise exploratória (EDA), vetorização TF-IDF, treinamento de modelos clássicos, fine-tuning do BERTimbau Base, ajuste de limiares na validação, avaliação com Bootstrap (IC 95% e Bootstrap Pareado) e análise por classe, aplicados a avaliações públicas da Google Play Store de duas fintechs brasileiras (**Banco Inter** e **Nubank**).
 
+## Entregáveis da Disciplina
+
+| Item | Arquivo / Link Direto |
+| :--- | :--- |
+| **1. Notebook Python (Pipeline Completo)** | [`notebooks/pipeline_completo_multirrotulo.ipynb`](notebooks/pipeline_completo_multirrotulo.ipynb) |
+| **2. Slides de Apresentação** | [`apresentacao/apresentacao_final_slides.pdf`](apresentacao/apresentacao_final_slides.pdf) / [`apresentacao/apresentacao_final.pptx`](apresentacao/apresentacao_final.pptx) |
+| **3. Vídeo-Apresentação (.mp4)** | [`apresentacao_final_video.mp4` (GitHub Release v1.0)](https://github.com/gustavocosta2/puc-nlp-fintech-reviews/releases/download/v1.0/apresentacao_final_video.mp4) |
+| **4. Paper com Resultados (Padrão SBC)** | [`artigo/main.pdf`](artigo/main.pdf) |
+
 ---
 
 ## Sumário
@@ -31,6 +40,9 @@ Por isso, o problema é formulado como **Classificação Textual Multirrótulo**
 .
 ├── README.md
 ├── requirements.txt
+├── apresentacao/
+│   ├── apresentacao_final_slides.pdf          # Slides finais em PDF
+│   └── apresentacao_final.pptx                # Slides finais editáveis
 ├── artigo/
 │   └── main.pdf                               # Artigo científico final compilado (padrão SBC)
 ├── data/
